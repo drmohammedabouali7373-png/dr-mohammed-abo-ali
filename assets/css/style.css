@@ -631,12 +631,12 @@ h2{
   body{font-size:16.5px;line-height:1.9}
   .hero{padding-block:34px 44px}
   .portrait{width:min(290px,78vw);margin:0 auto 14px;order:-1}
-  .portrait-frame{aspect-ratio:1;border-radius:50%}
-  .portrait-frame img{
-    object-fit:contain;
-    object-position:50% 0;
-    background:linear-gradient(180deg,#c8c5be 0%,#c4c1ba 40%,#bcb9b2 78%,#b6b3ac 100%);
+  .portrait-frame{
+    aspect-ratio:1;
+    border-radius:50%;
+    background:linear-gradient(180deg,#c7c4bd 0%,#c0bdb6 50%,#b9b6af 100%);
   }
+  .portrait-frame img{width:88%;height:auto;margin:0 auto;object-fit:fill}
   .hero-inner{gap:22px}
   h1{font-size:2.05rem}
   .lead{margin-top:20px}
