@@ -499,6 +499,20 @@ h2{
 }
 .ijaza p{margin:0 0 .6em;color:#d6cdb9;font-size:.96em;max-width:58ch;position:relative;z-index:1}
 
+.ijaza-facts{
+  list-style:none;
+  margin:16px 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 26px;
+  position:relative;
+  z-index:1;
+}
+.ijaza-facts li{display:flex;align-items:baseline;gap:8px;font-size:.95em;line-height:1.6}
+.ijaza-facts span{color:var(--gold-light);font-size:.84em;letter-spacing:.01em}
+.ijaza-facts b{color:#f6e6c0;font-weight:600}
+
 /* ---------------- تواصل ---------------- */
 
 .contact-card{
@@ -642,6 +656,7 @@ h2{
   .lead{margin-top:20px}
   .ijaza{flex-direction:column;text-align:center}
   .ijaza p{max-width:none}
+  .ijaza-facts{justify-content:center;margin-top:14px}
   .seal{flex-basis:88px;width:88px;height:88px;font-size:.9rem}
   .hero-actions .btn{flex:1 1 auto;text-align:center}
   .contact-card{flex-direction:column;align-items:stretch;text-align:center}
