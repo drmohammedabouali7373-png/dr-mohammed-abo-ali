@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/sitemap.xml
