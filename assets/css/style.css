@@ -525,30 +525,46 @@ h2{
 }
 .contact-number:hover,.contact-number:focus-visible{border-bottom-color:var(--gold)}
 
-.socials{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin:18px 0 0;
+
+.links-title{
+  margin:36px 0 0;
+  font-family:var(--font-head);
+  font-weight:600;
+  font-size:.98rem;
+  color:var(--green);
+}
+.links-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(152px,1fr));
+  gap:12px;
+  margin:14px 0 0;
   padding:0;
   list-style:none;
 }
-.socials a{
-  display:inline-flex;
+.links-grid a{
+  display:flex;
   align-items:center;
-  gap:8px;
-  font-family:var(--font-head);
-  font-size:.82rem;
-  padding:9px 18px;
-  border:1px solid var(--line);
-  border-radius:999px;
+  gap:10px;
+  padding:14px 18px;
   background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:12px;
   color:var(--green);
   text-decoration:none;
+  font-family:var(--font-head);
+  font-size:.86rem;
   transition:border-color .2s ease,transform .2s ease;
 }
-.socials a:hover,.socials a:focus-visible{border-color:#d8cdb6;transform:translateY(-1px)}
-.socials .ico{width:18px;height:18px}
+.links-grid a:hover,.links-grid a:focus-visible{border-color:#d8cdb6;transform:translateY(-1px)}
+.links-grid .ico{width:19px;height:19px;flex:0 0 19px;color:var(--gold)}
+.ico-char{
+  display:grid;
+  place-items:center;
+  font-family:var(--font-head);
+  font-weight:600;
+  font-size:1.05rem;
+  line-height:1;
+}
 
 /* ---------------- مواضع مؤقتة ---------------- */
 
@@ -620,6 +636,8 @@ h2{
   .seal{flex-basis:88px;width:88px;height:88px;font-size:.9rem}
   .hero-actions .btn{flex:1 1 auto;text-align:center}
   .contact-card{flex-direction:column;align-items:stretch;text-align:center}
+  .links-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .links-grid a{padding:13px 14px;font-size:.8rem;gap:8px}
   .contact-card .btn{width:100%}
   .footer-inner{flex-direction:column;text-align:center}
 }
