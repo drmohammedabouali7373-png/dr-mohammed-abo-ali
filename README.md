@@ -27,6 +27,7 @@ Official website of Dr. Mohammed Abu Ali — Qur'an teacher (tajweed, tafsir and
 
 - إضافة الصورة الشخصية مكان الموضع المؤقت في أعلى الصفحة (`portrait-frame`).
 - إضافة اسم المجيز وتاريخ الإجازة في قسم «الإجازة العلمية»، أو حذف السطر المؤقت.
+- لو وصل رابط يوتيوب: يُضاف كزر رابع في قائمة `socials` داخل قسم «تواصل» (الموضع معلَّم بتعليق PLACEHOLDER في `index.html`)، ويُضاف إلى `sameAs` في بيانات schema.org.
 - لو أُضيف نطاق خاص (Custom domain): استبدال `https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/` في `index.html` و`sitemap.xml` و`robots.txt`، وإضافة ملف `CNAME`.
 
 ## تعديل الهوية
