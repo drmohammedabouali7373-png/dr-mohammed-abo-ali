@@ -535,7 +535,7 @@ h2{
 }
 .links-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(152px,1fr));
+  grid-template-columns:repeat(auto-fit,minmax(196px,1fr));
   gap:12px;
   margin:14px 0 0;
   padding:0;
@@ -555,6 +555,8 @@ h2{
   font-size:.86rem;
   transition:border-color .2s ease,transform .2s ease;
 }
+.links-grid .lbl{display:flex;flex-direction:column;line-height:1.3}
+.links-grid .lbl-sub{font-size:.74em;color:#7d8271;font-weight:400;line-height:1.35}
 .links-grid a:hover,.links-grid a:focus-visible{border-color:#d8cdb6;transform:translateY(-1px)}
 .links-grid .ico{width:19px;height:19px;flex:0 0 19px;color:var(--gold)}
 .ico-char{
