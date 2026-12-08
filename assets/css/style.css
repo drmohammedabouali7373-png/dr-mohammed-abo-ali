@@ -677,3 +677,60 @@ h2{
   body{background:#fff;font-size:12pt}
   .section-alt,.ijaza,.site-footer{background:#fff;color:#000;border-color:#ccc}
 }
+
+/* ============================================================
+   الصفحة الإنجليزية (LTR) ومفتاح اللغة
+   ============================================================ */
+
+html[lang="en"]{
+  --font-body:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --font-head:"Optima","Gill Sans MT","Gill Sans","Trebuchet MS",-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+html[lang="en"] body{line-height:1.82}
+html[lang="en"] h1{line-height:1.1;letter-spacing:-.02em}
+html[lang="en"] .h1-sub{line-height:1.5;font-size:clamp(1rem,1.6vw,1.22rem)}
+html[lang="en"] .eyebrow{font-size:.74rem;letter-spacing:.09em;text-transform:uppercase}
+html[lang="en"] .section-kicker{letter-spacing:.2em}
+html[lang="en"] .chips li{letter-spacing:.02em}
+html[lang="en"] .steps li::before{content:counter(s)}
+html[lang="en"] .ijaza-facts span{letter-spacing:.04em;text-transform:uppercase;font-size:.76em}
+html[lang="en"] .seal{font-size:.92rem;letter-spacing:.05em}
+html[lang="en"] [lang="ar"]{font-family:"Segoe UI",Tahoma,"Geeza Pro","Noto Naskh Arabic",sans-serif}
+
+.site-header nav a.lang-link{
+  font-family:var(--font-head);
+  font-size:.8rem;
+  color:var(--green);
+  padding:5px 14px;
+  border:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  border-radius:999px;
+  background:var(--surface);
+  display:inline-block;
+  line-height:1.6;
+  white-space:nowrap;
+}
+.site-header nav a.lang-link:hover,
+.site-header nav a.lang-link:focus-visible{
+  color:var(--green);
+  border-color:var(--gold);
+  border-bottom-color:var(--gold);
+}
+.site-header nav a.lang-link[lang="en"]{font-family:"Optima","Gill Sans MT","Trebuchet MS","Segoe UI",system-ui,sans-serif;letter-spacing:.02em}
+.site-header nav a.lang-link[lang="ar"]{font-family:"Segoe UI",Tahoma,"Geeza Pro","Noto Naskh Arabic",sans-serif;font-size:.84rem;padding-block:4px}
+.lang-switch{margin-inline-start:2px}
+
+@media (max-width:600px){
+  html[lang="en"] .ijaza-facts{display:block}
+  html[lang="en"] .ijaza-facts li{display:block;margin-top:10px;font-size:.92em}
+  html[lang="en"] .ijaza-facts li:first-child{margin-top:14px}
+  html[lang="en"] .ijaza-facts span{display:block;margin-bottom:2px}
+}
+
+@media (max-width:760px){
+  .lang-switch{margin-inline-start:0}
+  .site-header nav a.lang-link{font-size:.78rem;padding:4px 12px}
+  html[lang="en"] .site-header nav ul{gap:8px 12px}
+  html[lang="en"] .site-header nav a{font-size:.76rem}
+  html[lang="en"] .site-header nav a.lang-link{font-size:.74rem;padding:3px 11px}
+}

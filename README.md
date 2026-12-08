@@ -8,7 +8,8 @@ Official website of Dr. Mohammed Abu Ali — Qur'an teacher (tajweed, tafsir and
 
 | المسار | الوظيفة |
 | --- | --- |
-| `index.html` | الصفحة الوحيدة، عربية واتجاهها من اليمين إلى اليسار (`lang="ar" dir="rtl"`)، وفيها بيانات schema.org للشخص والخدمة. |
+| `index.html` | الصفحة العربية، واتجاهها من اليمين إلى اليسار (`lang="ar" dir="rtl"`)، وفيها بيانات schema.org للشخص والخدمة. |
+| `en/index.html` | الصفحة الإنجليزية (`lang="en" dir="ltr"`)، بنفس التصميم والصورة والبيانات، مع hreflang متبادل ومفتاح لغة في الترويسة. |
 | `assets/css/style.css` | كل الأنماط، والخطوط مضمّنة في أوّله بـ `@font-face`. |
 | `assets/fonts/` | خطّا Noto Naskh Arabic و Noto Kufi Arabic مستضافان محليًّا (لا طلبات على خدمات خارجية). |
 | `assets/img/` | الأيقونة، صورة المشاركة `og-image.png` (1200×630)، والصورة الشخصية `portrait-360/720` بصيغتي WebP وJPEG. |
