@@ -19,4 +19,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/waqf-al-maana/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/waqf-al-maana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/waqf-al-maana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/waqf-al-maana/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/waqf-al-maana/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/waqf-al-maana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/waqf-al-maana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/waqf-al-maana/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
