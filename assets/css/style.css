@@ -718,6 +718,10 @@ html[lang="en"] [lang="ar"]{font-family:"Segoe UI",Tahoma,"Geeza Pro","Noto Nask
 }
 .site-header nav a.lang-link[lang="en"]{font-family:"Optima","Gill Sans MT","Trebuchet MS","Segoe UI",system-ui,sans-serif;letter-spacing:.02em}
 .site-header nav a.lang-link[lang="ar"]{font-family:"Segoe UI",Tahoma,"Geeza Pro","Noto Naskh Arabic",sans-serif;font-size:.84rem;padding-block:4px}
+.brand-mark,.footer-mark{
+  font-family:"Optima","Gill Sans MT","Gill Sans","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  letter-spacing:0;
+}
 .lang-switch{margin-inline-start:2px}
 
 @media (max-width:600px){
