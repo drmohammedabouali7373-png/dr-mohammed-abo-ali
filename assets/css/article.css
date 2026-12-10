@@ -22,6 +22,14 @@
 }
 .article-head h1::after{margin-top:16px}
 
+.article-head .article-sub{
+  margin:12px 0 0;
+  font-family:var(--font-head);
+  font-size:clamp(1rem,1.7vw,1.2rem);
+  line-height:1.7;
+  color:var(--ink-soft);
+}
+
 .article-meta{
   margin:16px 0 0;
   font-size:.86rem;

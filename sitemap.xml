@@ -73,4 +73,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/ihdina-al-sirat-al-mustaqim/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/ihdina-al-sirat-al-mustaqim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/ihdina-al-sirat-al-mustaqim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/ihdina-al-sirat-al-mustaqim/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/ihdina-al-sirat-al-mustaqim/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/ihdina-al-sirat-al-mustaqim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/ihdina-al-sirat-al-mustaqim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/ihdina-al-sirat-al-mustaqim/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
