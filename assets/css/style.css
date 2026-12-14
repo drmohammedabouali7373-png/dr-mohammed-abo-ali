@@ -676,6 +676,11 @@ h2{
   .site-header,.hero-actions,.skip-link{display:none}
   body{background:#fff;font-size:12pt}
   .section-alt,.ijaza,.site-footer{background:#fff;color:#000;border-color:#ccc}
+  .site-footer{color:#000}
+  .footer-brand strong,.footer-brand small,.footer-note,.footer-book,.footer-cta{color:#000}
+  .footer-mark{color:#000;border-color:#555}
+  .footer-cta,.footer-book{border-color:#555}
+  .footer-book{text-decoration-color:#000}
 }
 
 /* ============================================================
@@ -761,9 +766,27 @@ html[lang="en"] [lang="ar"]{font-family:"Segoe UI",Tahoma,"Geeza Pro","Noto Nask
   padding:7px 16px;
 }
 .footer-cta:hover,.footer-cta:focus-visible{border-color:var(--gold-light);color:#fff}
-.footer-book{font-size:.8rem;color:#a9a293;text-decoration:none;border-bottom:1px solid rgba(169,162,147,.4);padding-bottom:1px}
-.footer-book:hover,.footer-book:focus-visible{color:var(--gold-light);border-bottom-color:var(--gold-light)}
+.footer-book{
+  font-family:var(--font-head);
+  font-size:.92rem;
+  color:var(--gold-light);
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+  padding:7px 10px;
+  white-space:nowrap;
+}
+.footer-book:hover,.footer-book:focus-visible{color:#fff;text-decoration-color:#fff}
 
 .cta-early{margin:22px 0 0}
 .btn-sm{padding:10px 20px;font-size:.82rem}
 .btn-sm .ico{width:18px;height:18px;flex:0 0 18px}
+
+/* وضع الطباعة: نصوص الفوتر على خلفية بيضاء (البلوك في آخر الملف ليتقدّم على قواعد الشاشة) */
+@media print{
+  .site-footer{background:#fff !important;color:#000 !important;border-top:1px solid #ccc}
+  .footer-brand strong,.footer-brand small,.footer-note,.footer-cta,.footer-book{color:#000 !important}
+  .footer-mark{color:#000 !important;border-color:#555 !important}
+  .footer-cta,.footer-book{border-color:#555 !important}
+  .footer-book{text-decoration-color:#000 !important}
+}
