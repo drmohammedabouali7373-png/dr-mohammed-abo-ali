@@ -274,3 +274,24 @@
   font-size:1.04em;
 }
 .author-sign .sign-cred{color:#7d8271;font-size:.9em}
+
+/* ============================================================
+   أسئلة شائعة ومقالات ذات صلة
+   ============================================================ */
+.faq{margin:0 0 clamp(18px,2.4vw,24px)}
+.faq h3{
+  font-family:var(--font-head);
+  font-size:1rem;
+  color:var(--green);
+  margin:clamp(18px,2.4vw,24px) 0 6px;
+}
+.faq h3:first-child{margin-top:0}
+.faq p{margin:0;color:var(--ink-soft)}
+.related{
+  list-style:none;
+  padding:0;
+  margin:0 0 clamp(18px,2.4vw,24px);
+}
+.related li{margin-bottom:10px}
+.related a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(14,59,54,.25);padding-bottom:1px}
+.related a:hover,.related a:focus-visible{border-bottom-color:var(--gold)}
