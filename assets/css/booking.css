@@ -1,0 +1,175 @@
+/* ============================================================
+   صفحة الحجز — تُحمَّل بعد style.css وarticle.css
+   لا تُغيّر شيئًا في بقية الموقع: كل الأنماط هنا محصورة في
+   الفئات التي تبدأ بـ booking- أو في حقول النموذج داخل
+   .booking-card.
+   ============================================================ */
+
+.booking-intro{
+  margin:clamp(18px,2.6vw,24px) 0 0;
+  max-width:64ch;
+  font-size:1.02em;
+  line-height:1.95;
+  color:var(--ink-soft);
+}
+
+.booking-note{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  margin:clamp(18px,2.6vw,24px) 0 0;
+  padding:14px 16px;
+  background:var(--bg-alt);
+  border:1px solid var(--line);
+  border-inline-start:3px solid var(--gold);
+  border-radius:0 12px 12px 0;
+  font-size:.92rem;
+  line-height:1.8;
+  color:var(--ink-soft);
+}
+html[dir="ltr"] .booking-note{border-radius:12px 0 0 12px}
+
+.booking-card{
+  margin:clamp(22px,3vw,30px) 0 0;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:clamp(22px,3.4vw,34px);
+}
+
+.booking-form{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px 20px;
+}
+
+.booking-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.booking-field-wide{grid-column:1/-1}
+.booking-field[hidden]{display:none}
+
+.booking-field > label,
+.booking-field .booking-label{
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+  font-family:var(--font-head);
+  font-size:.84rem;
+  color:var(--green);
+}
+.booking-opt{
+  font-family:var(--font-body);
+  font-size:.78rem;
+  color:#8a917f;
+}
+
+.booking-field input[type="text"],
+.booking-field select{
+  width:100%;
+  min-height:48px;
+  padding:11px 14px;
+  font-family:var(--font-body);
+  font-size:1rem;
+  color:var(--ink);
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.booking-field input[type="text"]::placeholder{color:#a3a99f}
+.booking-field input[type="text"]:focus,
+.booking-field select:focus{
+  outline:none;
+  border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(169,127,52,.16);
+}
+.booking-field select{
+  appearance:none;
+  -webkit-appearance:none;
+  padding-inline-end:38px;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.6 6 6.4l5-4.8' fill='none' stroke='%230e3b36' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 14px center;
+  background-size:12px 8px;
+}
+html[dir="rtl"] .booking-field select{background-position:left 14px center}
+
+.booking-days{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.booking-day{position:relative;display:inline-flex}
+.booking-day input{position:absolute;inset-inline-start:0;top:0;width:1px;height:1px;opacity:0}
+.booking-day span{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:42px;
+  padding:8px 15px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:#fff;
+  font-family:var(--font-head);
+  font-size:.8rem;
+  color:var(--green);
+  cursor:pointer;
+  transition:background .18s ease,border-color .18s ease,color .18s ease;
+}
+.booking-day input:checked + span{
+  background:var(--green);
+  border-color:var(--green);
+  color:#fdf8ee;
+}
+.booking-day input:focus-visible + span{
+  outline:2px solid var(--gold);
+  outline-offset:2px;
+}
+
+.booking-actions{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-top:22px;
+}
+.booking-actions .btn{width:100%;max-width:360px}
+.booking-privacy{margin:0;font-size:.82rem;line-height:1.7;color:#8a917f}
+
+.booking-preview{margin-top:4px}
+.booking-preview summary{
+  cursor:pointer;
+  font-family:var(--font-head);
+  font-size:.82rem;
+  color:var(--green);
+  padding:6px 0;
+}
+.booking-preview summary:hover{color:var(--green-2)}
+.booking-preview pre{
+  margin:8px 0 0;
+  padding:14px 16px;
+  background:var(--bg-alt);
+  border:1px solid var(--line);
+  border-radius:12px;
+  font-family:var(--font-body);
+  font-size:.92rem;
+  line-height:1.85;
+  color:var(--ink-soft);
+  white-space:pre-wrap;
+  word-break:break-word;
+}
+
+.booking-direct{
+  margin:clamp(20px,2.6vw,26px) 0 0;
+  font-size:.9rem;
+  color:var(--ink-soft);
+}
+.booking-direct a{
+  font-family:var(--font-head);
+  color:var(--green);
+  text-decoration:none;
+  border-bottom:1px solid rgba(169,127,52,.5);
+  padding-bottom:1px;
+}
+.booking-direct a:hover,.booking-direct a:focus-visible{border-bottom-color:var(--gold)}
+
+@media (max-width:600px){
+  .booking-form{grid-template-columns:1fr;gap:16px}
+  .booking-actions .btn{max-width:none}
+  .booking-card{padding:20px 18px}
+  .booking-day span{padding:8px 13px;min-height:40px;font-size:.78rem}
+}

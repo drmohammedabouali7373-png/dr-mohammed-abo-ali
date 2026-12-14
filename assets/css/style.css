@@ -738,3 +738,32 @@ html[lang="en"] [lang="ar"]{font-family:"Segoe UI",Tahoma,"Geeza Pro","Noto Nask
   html[lang="en"] .site-header nav a{font-size:.76rem}
   html[lang="en"] .site-header nav a.lang-link{font-size:.74rem;padding:3px 11px}
 }
+
+/* ---------------- زر الحجز في القائمة والتذييل ---------------- */
+.site-header nav a.nav-book{
+  color:var(--green);
+  border:1px solid rgba(14,59,54,.28);
+  border-radius:999px;
+  padding:5px 13px;
+  font-size:.8rem;
+}
+.site-header nav a.nav-book:hover,
+.site-header nav a.nav-book:focus-visible{background:rgba(14,59,54,.06);border-color:var(--gold)}
+
+.footer-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0}
+.footer-cta{
+  font-family:var(--font-head);
+  font-size:.84rem;
+  color:#f2ead6;
+  text-decoration:none;
+  border:1px solid rgba(227,192,122,.45);
+  border-radius:999px;
+  padding:7px 16px;
+}
+.footer-cta:hover,.footer-cta:focus-visible{border-color:var(--gold-light);color:#fff}
+.footer-book{font-size:.8rem;color:#a9a293;text-decoration:none;border-bottom:1px solid rgba(169,162,147,.4);padding-bottom:1px}
+.footer-book:hover,.footer-book:focus-visible{color:var(--gold-light);border-bottom-color:var(--gold-light)}
+
+.cta-early{margin:22px 0 0}
+.btn-sm{padding:10px 20px;font-size:.82rem}
+.btn-sm .ico{width:18px;height:18px;flex:0 0 18px}
