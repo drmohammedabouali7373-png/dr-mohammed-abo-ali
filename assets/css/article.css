@@ -295,3 +295,6 @@
 .related li{margin-bottom:10px}
 .related a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(14,59,54,.25);padding-bottom:1px}
 .related a:hover,.related a:focus-visible{border-bottom-color:var(--gold)}
+
+.article-meta a{color:inherit;text-decoration:underline;text-decoration-color:#c9a24a;text-underline-offset:3px}
+.article-meta a:hover{color:#0d4a45}
