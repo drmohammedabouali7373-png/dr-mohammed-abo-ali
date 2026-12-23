@@ -307,4 +307,42 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- جديد: صفحتا سياسة الخصوصية -->
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/privacy/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/privacy/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <!-- نقص حالي: النسختان الإنجليزيتان لمقالَي القمر والرحمن غير موجودتين في خريطة الموقع -->
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/al-qamar-yassarna-al-quran-lil-dhikr/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/al-qamar-yassarna-al-quran-lil-dhikr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/al-qamar-yassarna-al-quran-lil-dhikr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/al-qamar-yassarna-al-quran-lil-dhikr/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/hal-jazaa-al-ihsan-illa-al-ihsan/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/hal-jazaa-al-ihsan-illa-al-ihsan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/en/articles/hal-jazaa-al-ihsan-illa-al-ihsan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmohammedabouali7373-png.github.io/dr-mohammed-abo-ali/articles/hal-jazaa-al-ihsan-illa-al-ihsan/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
