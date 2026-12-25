@@ -298,3 +298,15 @@
 
 .article-meta a{color:inherit;text-decoration:underline;text-decoration-color:#c9a24a;text-underline-offset:3px}
 .article-meta a:hover{color:#0d4a45}
+
+.sources .src-url{
+  display:block;
+  margin-top:4px;
+  font-size:.76rem;
+  line-height:1.6;
+  color:#7d8271;
+  direction:ltr;
+  text-align:left;
+  word-break:break-all;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
