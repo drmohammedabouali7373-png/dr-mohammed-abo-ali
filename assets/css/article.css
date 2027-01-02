@@ -310,3 +310,20 @@
   word-break:break-all;
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
 }
+
+/* translation line under a quoted Arabic passage (English edition) */
+.matn .quote-tr {
+  font-size: .93em;
+  line-height: 1.7;
+  color: #5b6b66;
+  margin: .35rem 0 .1rem;
+}
+.matn .quote-tr .quote-tr-label {
+  display: inline-block;
+  font-size: .72em;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #9a7f3f;
+  margin-inline-end: .5em;
+}
+[dir="rtl"] .matn .quote-tr { text-align: right; }
